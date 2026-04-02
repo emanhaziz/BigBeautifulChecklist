@@ -1,0 +1,6 @@
+flask
+flask-cors
+twilio
+anthropic
+apscheduler
+python-dotenv
